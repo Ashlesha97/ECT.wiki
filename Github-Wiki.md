@@ -1,3 +1,10 @@
+## Table of Content
+
+[Markdown Syntax Classroom Practice](#Markdown-Syntax-Classroom-Practice)
+* [Create a Table](#Create-a-Table)
+* [Upload an Image](#Upload-an-Image)
+* [Create a Link](#Create-a-Link)
+
 # Markdown Syntax Classroom Practice
 
 In this section, we are going to learn the following:
@@ -24,5 +31,8 @@ Click on the link to access the new content writing course.
 
 [Content Writing Course](https://sites.google.com/sixpl.com/cwc/)
 
-[Click here to contact me] (mailto:Ashleshaw@97@gmail.com)
+[Click here to contact me](mailto:ashleshaw.97@gmail.com)
+
+
+
 
