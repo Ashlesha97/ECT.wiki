@@ -23,7 +23,7 @@ In this section, we are going to learn the following:
 
 ## Upload an Image
 
-![Ashlesha](https://github.com/Ashlesha97/ECT/blob/main/asadsa.jpeg)
+![Ashlesha](https://github.com/Ashlesha97/ECT/blob/main/What_to_do.jpeg)
 
 ## Create a Link
 
